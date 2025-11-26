@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Zingoo",
+  "description": "A next-generation social media platform featuring AI-assisted content creation and intelligent interaction.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
